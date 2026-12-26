@@ -587,9 +587,14 @@ html{background:#f4f5f7}body:before{display:none}header{background:#ffffffb8}#ba
 #report .ranked span:last-child{min-width:0;font-weight:700;color:#841d39;white-space:nowrap;font-variant-numeric:tabular-nums}
 #report .ranked:last-child{border-bottom:0}
 #message37:empty{display:none}
+.resolveSync{box-sizing:border-box;width:min(410px,92vw);max-height:85vh;padding:18px;border:0;border-radius:20px;overflow:auto;overflow-wrap:anywhere}
+.resolveSync button,.resolveSync input{width:100%;margin:4px 0;padding:12px;border-radius:12px;white-space:normal;overflow-wrap:anywhere}
+.resolveSync button{background:#f8edf0;color:#69162c}
+.resolveSync img{display:block;max-height:150px;max-width:100%;margin:6px auto}
+#echanges button{max-width:100%;white-space:normal}
 </style>
 <header id=mast><div><h1><img id=brandLogo class=houseMark src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI2NDAiIGhlaWdodD0iMTkwIiB2aWV3Qm94PSIwIDAgNjQwIDE5MCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJNYSBDYXZlIOKAlCBHdWlkZXIsIGTDqWd1c3RlciwgZ8OpcmVyIj4KPHBhdGggZD0iTTI2IDE0VjEwUTI2IDUgMzEgNUg0MFE0NSA1IDQ1IDEwVjE0TDQ0IDE2IDQ1IDQ5QzQ1IDU2IDYwIDU2IDYwIDc1VjE3NlE2MCAxODUgNTEgMTg1SDIwUTExIDE4NSAxMSAxNzZWNzVDMTEgNTYgMjYgNTYgMjYgNDlMMjcgMTZaIi8+CjxwYXRoIGZpbGw9IiNmZmYiIGQ9Ik0yMiA5NEg0OUw1NCAxMTdRNTcgMTMxIDQxIDEzN1EzNyAxMzggMzcgMTQyVjE3NFEzNyAxNzkgNDYgMTgwVjE4MUgyNVYxODBRMzQgMTc5IDM0IDE3NFYxNDJRMzQgMTM4IDMwIDEzN1ExNCAxMzEgMTcgMTE3WiIvPgo8cGF0aCBmaWxsPSIjN2QwNTA3IiBkPSJNMjAgMTE1QzMyIDExNiA0MCAxMDcgNTEgMTEyTDUyLjUgMTE5QzU2IDE0MCAxNSAxNDAgMTkgMTE5WiIvPgo8cGF0aCBkPSJNODIgMTQ0VjVIMTI3TDEzNyA5NkgxMzlMMTQ5IDVIMTkzVjE0NEgxNjdWNTFIMTY0TDE1MiAxNDRIMTI0TDExMiA1MUgxMDlWMTQ0WiIvPgo8cGF0aCBmaWxsLXJ1bGU9ImV2ZW5vZGQiIGlkPSJhIiBkPSJNMjAxIDE0NEwyMTggNUgyNjhMMjg1IDE0NEgyNTJMMjUwIDEyNEgyMjlMMjI3IDE0NFpNMjMxIDEwNkgyNDlMMjQ0IDMxSDIzOVoiLz4KPHBhdGggZD0iTTM4OSA1VjI3SDM2NkMzNTggMjcgMzU3IDQ0IDM1NyA3NVMzNTggMTIyIDM2NiAxMjJIMzg5VjE0NEgzNTJDMzMyIDE0NCAzMjYgMTEwIDMyNiA3NVMzMzIgNSAzNTIgNVoiLz4KPHBhdGggZmlsbC1ydWxlPSJldmVub2RkIiBkPSJNMzk0IDE0NEw0MTEgNUg0NjFMNDc4IDE0NEg0NDVMNDQzIDEyNEg0MjJMNDIwIDE0NFpNNDI0IDEwNkg0NDJMNDM3IDMxSDQzMloiLz4KPHBhdGggZD0iTTQ3NiA1SDUwOUw1MTkgMTE1SDUyM0w1MzMgNUg1NjFMNTQ0IDE0NEg0OTRaTTU2NyA1SDYyN1YyN0g1OThWNTdINjI1Vjc5SDU5OFYxMjJINjI5VjE0NEg1NjdaIi8+CjxwYXRoIGQ9Ik04NCAxNTJINjI4VjE1Nkg4NFoiLz4KPGcgZmlsbD0iIzdkMDUwNyIgdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODkgMTU3LjIpIHNjYWxlKC4zNDggLjI0NCkiPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDAgMTAwKSIgZD0iTTc0LjcwNzAzMSAtNS40MTk5MjE5UTY3LjY3NTc4MSAtMi4wMDE5NTMxIDYwLjEwNzQyMiAtMC4yOTI5Njg3NVE1Mi41MzkwNjIgMS40MTYwMTU2IDQ0LjQ4MjQyMiAxLjQxNjAxNTZRMjYuMjY5NTMxIDEuNDE2MDE1NiAxNS42MjUgLTguNzY0NjQ4NFE0Ljk4MDQ2ODggLTE4Ljk0NTMxMiA0Ljk4MDQ2ODggLTM2LjM3Njk1M1E0Ljk4MDQ2ODggLTU0LjAwMzkwNiAxNS44MjAzMTIgLTY0LjExMTMyOFEyNi42NjAxNTYgLTc0LjIxODc1IDQ1LjUwNzgxMiAtNzQuMjE4NzVRNTIuNzgzMjAzIC03NC4yMTg3NSA1OS40NDgyNDIgLTcyLjg1MTU2MlE2Ni4xMTMyODEgLTcxLjQ4NDM3NSA3Mi4wMjE0ODQgLTY4Ljc5ODgyOEw3Mi4wMjE0ODQgLTUzLjcxMDkzOFE2NS45MTc5NjkgLTU3LjE3NzczNCA1OS44ODc2OTUgLTU4Ljg4NjcxOVE1My44NTc0MjIgLTYwLjU5NTcwMyA0Ny44MDI3MzQgLTYwLjU5NTcwM1EzNi41NzIyNjYgLTYwLjU5NTcwMyAzMC40OTMxNjQgLTU0LjMyMTI4OVEyNC40MTQwNjIgLTQ4LjA0Njg3NSAyNC40MTQwNjIgLTM2LjM3Njk1M1EyNC40MTQwNjIgLTI0LjgwNDY4OCAzMC4yNzM0MzggLTE4LjUwNTg1OVEzNi4xMzI4MTIgLTEyLjIwNzAzMSA0Ni45MjM4MjggLTEyLjIwNzAzMVE0OS44NTM1MTYgLTEyLjIwNzAzMSA1Mi4zNjgxNjQgLTEyLjU3MzI0MlE1NC44ODI4MTIgLTEyLjkzOTQ1MyA1Ni44ODQ3NjYgLTEzLjcyMDcwM0w1Ni44ODQ3NjYgLTI3Ljg4MDg1OUw0NS40MTAxNTYgLTI3Ljg4MDg1OUw0NS40MTAxNTYgLTQwLjQ3ODUxNkw3NC43MDcwMzEgLTQwLjQ3ODUxNkw3NC43MDcwMzEgLTUuNDE5OTIxOVoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4Mi4wODAxIDEwMCkiIGQ9Ik05LjE3OTY4NzUgLTcyLjkwMDM5MUwyNy45Nzg1MTYgLTcyLjkwMDM5MUwyNy45Nzg1MTYgLTI5LjE5OTIxOVEyNy45Nzg1MTYgLTIwLjE2NjAxNiAzMC45MzI2MTcgLTE2LjI4NDE4UTMzLjg4NjcxOSAtMTIuNDAyMzQ0IDQwLjU3NjE3MiAtMTIuNDAyMzQ0UTQ3LjMxNDQ1MyAtMTIuNDAyMzQ0IDUwLjI2ODU1NSAtMTYuMjg0MThRNTMuMjIyNjU2IC0yMC4xNjYwMTYgNTMuMjIyNjU2IC0yOS4xOTkyMTlMNTMuMjIyNjU2IC03Mi45MDAzOTFMNzIuMDIxNDg0IC03Mi45MDAzOTFMNzIuMDIxNDg0IC0yOS4xOTkyMTlRNzIuMDIxNDg0IC0xMy43MjA3MDMgNjQuMjU3ODEyIC02LjE1MjM0MzhRNTYuNDk0MTQxIDEuNDE2MDE1NiA0MC41NzYxNzIgMS40MTYwMTU2UTI0LjcwNzAzMSAxLjQxNjAxNTYgMTYuOTQzMzU5IC02LjE1MjM0MzhROS4xNzk2ODc1IC0xMy43MjA3MDMgOS4xNzk2ODc1IC0yOS4xOTkyMTlMOS4xNzk2ODc1IC03Mi45MDAzOTFaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTYzLjI4MSAxMDApIiBkPSJNOS4xNzk2ODc1IC03Mi45MDAzOTFMMjcuOTc4NTE2IC03Mi45MDAzOTFMMjcuOTc4NTE2IDBMOS4xNzk2ODc1IDBMOS4xNzk2ODc1IC03Mi45MDAzOTFaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMjAwLjQ4OCAxMDApIiBkPSJNMjcuOTc4NTE2IC01OC42OTE0MDZMMjcuOTc4NTE2IC0xNC4yMDg5ODRMMzQuNzE2Nzk3IC0xNC4yMDg5ODRRNDYuMjQwMjM0IC0xNC4yMDg5ODQgNTIuMzE5MzM2IC0xOS45MjE4NzVRNTguMzk4NDM4IC0yNS42MzQ3NjYgNTguMzk4NDM4IC0zNi41MjM0MzhRNTguMzk4NDM4IC00Ny4zNjMyODEgNTIuMzQzNzUgLTUzLjAyNzM0NFE0Ni4yODkwNjIgLTU4LjY5MTQwNiAzNC43MTY3OTcgLTU4LjY5MTQwNkwyNy45Nzg1MTYgLTU4LjY5MTQwNlpNOS4xNzk2ODc1IC03Mi45MDAzOTFMMjkuMDAzOTA2IC03Mi45MDAzOTFRNDUuNjA1NDY5IC03Mi45MDAzOTEgNTMuNzM1MzUyIC03MC41MzIyMjdRNjEuODY1MjM0IC02OC4xNjQwNjIgNjcuNjc1NzgxIC02Mi41UTcyLjgwMjczNCAtNTcuNTY4MzU5IDc1LjI5Mjk2OSAtNTEuMTIzMDQ3UTc3Ljc4MzIwMyAtNDQuNjc3NzM0IDc3Ljc4MzIwMyAtMzYuNTIzNDM4UTc3Ljc4MzIwMyAtMjguMjcxNDg0IDc1LjI5Mjk2OSAtMjEuODAxNzU4UTcyLjgwMjczNCAtMTUuMzMyMDMxIDY3LjY3NTc4MSAtMTAuNDAwMzkxUTYxLjgxNjQwNiAtNC43MzYzMjgxIDUzLjYxMzI4MSAtMi4zNjgxNjQxUTQ1LjQxMDE1NiAwIDI5LjAwMzkwNiAwTDkuMTc5Njg3NSAwTDkuMTc5Njg3NSAtNzIuOTAwMzkxWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI4My40OTYgMTAwKSIgZD0iTTkuMTc5Njg3NSAtNzIuOTAwMzkxTDU5LjkxMjEwOSAtNzIuOTAwMzkxTDU5LjkxMjEwOSAtNTguNjkxNDA2TDI3Ljk3ODUxNiAtNTguNjkxNDA2TDI3Ljk3ODUxNiAtNDUuMTE3MTg4TDU4LjAwNzgxMiAtNDUuMTE3MTg4TDU4LjAwNzgxMiAtMzAuOTA4MjAzTDI3Ljk3ODUxNiAtMzAuOTA4MjAzTDI3Ljk3ODUxNiAtMTQuMjA4OTg0TDYwLjk4NjMyOCAtMTQuMjA4OTg0TDYwLjk4NjMyOCAwTDkuMTc5Njg3NSAwTDkuMTc5Njg3NSAtNzIuOTAwMzkxWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDM1MS44MDcgMTAwKSIgZD0iTTM1Ljg4ODY3MiAtNDAuNTc2MTcyUTQxLjc5Njg3NSAtNDAuNTc2MTcyIDQ0LjM2MDM1MiAtNDIuNzczNDM4UTQ2LjkyMzgyOCAtNDQuOTcwNzAzIDQ2LjkyMzgyOCAtNTBRNDYuOTIzODI4IC01NC45ODA0NjkgNDQuMzYwMzUyIC01Ny4xMjg5MDZRNDEuNzk2ODc1IC01OS4yNzczNDQgMzUuODg4NjcyIC01OS4yNzczNDRMMjcuOTc4NTE2IC01OS4yNzczNDRMMjcuOTc4NTE2IC00MC41NzYxNzJMMzUuODg4NjcyIC00MC41NzYxNzJaTTI3Ljk3ODUxNiAtMjcuNTg3ODkxTDI3Ljk3ODUxNiAwTDkuMTc5Njg3NSAwTDkuMTc5Njg3NSAtNzIuOTAwMzkxTDM3Ljg5MDYyNSAtNzIuOTAwMzkxUTUyLjI5NDkyMiAtNzIuOTAwMzkxIDU5LjAwODc4OSAtNjguMDY2NDA2UTY1LjcyMjY1NiAtNjMuMjMyNDIyIDY1LjcyMjY1NiAtNTIuNzgzMjAzUTY1LjcyMjY1NiAtNDUuNTU2NjQxIDYyLjIzMTQ0NSAtNDAuOTE3OTY5UTU4Ljc0MDIzNCAtMzYuMjc5Mjk3IDUxLjcwODk4NCAtMzQuMDgyMDMxUTU1LjU2NjQwNiAtMzMuMjAzMTI1IDU4LjYxODE2NCAtMzAuMTAyNTM5UTYxLjY2OTkyMiAtMjcuMDAxOTUzIDY0Ljc5NDkyMiAtMjAuNzAzMTI1TDc1IDBMNTQuOTgwNDY5IDBMNDYuMDkzNzUgLTE4LjExNTIzNFE0My40MDgyMDMgLTIzLjU4Mzk4NCA0MC42NDk0MTQgLTI1LjU4NTkzOFEzNy44OTA2MjUgLTI3LjU4Nzg5MSAzMy4zMDA3ODEgLTI3LjU4Nzg5MUwyNy45Nzg1MTYgLTI3LjU4Nzg5MVoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg0MjguODA5IDEwMCkiIGQ9Ik0xMC4yMDUwNzggLTE4Ljg5NjQ4NEwyNy43ODMyMDMgLTE4Ljg5NjQ4NEwyNy43ODMyMDMgLTQuMDAzOTA2MkwxNS43MjI2NTYgMTQuMjA4OTg0TDUuMzIyMjY1NiAxNC4yMDg5ODRMMTAuMjA1MDc4IC00LjAwMzkwNjJMMTAuMjA1MDc4IC0xOC44OTY0ODRaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNDY2Ljc5NyAxMDApIiBkPSIiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg1MDEuNjExIDEwMCkiIGQ9Ik0yNy45Nzg1MTYgLTU4LjY5MTQwNkwyNy45Nzg1MTYgLTE0LjIwODk4NEwzNC43MTY3OTcgLTE0LjIwODk4NFE0Ni4yNDAyMzQgLTE0LjIwODk4NCA1Mi4zMTkzMzYgLTE5LjkyMTg3NVE1OC4zOTg0MzggLTI1LjYzNDc2NiA1OC4zOTg0MzggLTM2LjUyMzQzOFE1OC4zOTg0MzggLTQ3LjM2MzI4MSA1Mi4zNDM3NSAtNTMuMDI3MzQ0UTQ2LjI4OTA2MiAtNTguNjkxNDA2IDM0LjcxNjc5NyAtNTguNjkxNDA2TDI3Ljk3ODUxNiAtNTguNjkxNDA2Wk05LjE3OTY4NzUgLTcyLjkwMDM5MUwyOS4wMDM5MDYgLTcyLjkwMDM5MVE0NS42MDU0NjkgLTcyLjkwMDM5MSA1My43MzUzNTIgLTcwLjUzMjIyN1E2MS44NjUyMzQgLTY4LjE2NDA2MiA2Ny42NzU3ODEgLTYyLjVRNzIuODAyNzM0IC01Ny41NjgzNTkgNzUuMjkyOTY5IC01MS4xMjMwNDdRNzcuNzgzMjAzIC00NC42Nzc3MzQgNzcuNzgzMjAzIC0zNi41MjM0MzhRNzcuNzgzMjAzIC0yOC4yNzE0ODQgNzUuMjkyOTY5IC0yMS44MDE3NThRNzIuODAyNzM0IC0xNS4zMzIwMzEgNjcuNjc1NzgxIC0xMC40MDAzOTFRNjEuODE2NDA2IC00LjczNjMyODEgNTMuNjEzMjgxIC0yLjM2ODE2NDFRNDUuNDEwMTU2IDAgMjkuMDAzOTA2IDBMOS4xNzk2ODc1IDBMOS4xNzk2ODc1IC03Mi45MDAzOTFaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNTg0LjYxOSAxMDApIiBkPSJNOS4xNzk2ODc1IC03Mi45MDAzOTFMNTkuOTEyMTA5IC03Mi45MDAzOTFMNTkuOTEyMTA5IC01OC42OTE0MDZMMjcuOTc4NTE2IC01OC42OTE0MDZMMjcuOTc4NTE2IC00NS4xMTcxODhMNTguMDA3ODEyIC00NS4xMTcxODhMNTguMDA3ODEyIC0zMC45MDgyMDNMMjcuOTc4NTE2IC0zMC45MDgyMDNMMjcuOTc4NTE2IC0xNC4yMDg5ODRMNjAuOTg2MzI4IC0xNC4yMDg5ODRMNjAuOTg2MzI4IDBMOS4xNzk2ODc1IDBMOS4xNzk2ODc1IC03Mi45MDAzOTFaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNjUyLjkzIDEwMCkiIGQ9Ik03NC43MDcwMzEgLTUuNDE5OTIxOVE2Ny42NzU3ODEgLTIuMDAxOTUzMSA2MC4xMDc0MjIgLTAuMjkyOTY4NzVRNTIuNTM5MDYyIDEuNDE2MDE1NiA0NC40ODI0MjIgMS40MTYwMTU2UTI2LjI2OTUzMSAxLjQxNjAxNTYgMTUuNjI1IC04Ljc2NDY0ODRRNC45ODA0Njg4IC0xOC45NDUzMTIgNC45ODA0Njg4IC0zNi4zNzY5NTNRNC45ODA0Njg4IC01NC4wMDM5MDYgMTUuODIwMzEyIC02NC4xMTEzMjhRMjYuNjYwMTU2IC03NC4yMTg3NSA0NS41MDc4MTIgLTc0LjIxODc1UTUyLjc4MzIwMyAtNzQuMjE4NzUgNTkuNDQ4MjQyIC03Mi44NTE1NjJRNjYuMTEzMjgxIC03MS40ODQzNzUgNzIuMDIxNDg0IC02OC43OTg4MjhMNzIuMDIxNDg0IC01My43MTA5MzhRNjUuOTE3OTY5IC01Ny4xNzc3MzQgNTkuODg3Njk1IC01OC44ODY3MTlRNTMuODU3NDIyIC02MC41OTU3MDMgNDcuODAyNzM0IC02MC41OTU3MDNRMzYuNTcyMjY2IC02MC41OTU3MDMgMzAuNDkzMTY0IC01NC4zMjEyODlRMjQuNDE0MDYyIC00OC4wNDY4NzUgMjQuNDE0MDYyIC0zNi4zNzY5NTNRMjQuNDE0MDYyIC0yNC44MDQ2ODggMzAuMjczNDM4IC0xOC41MDU4NTlRMzYuMTMyODEyIC0xMi4yMDcwMzEgNDYuOTIzODI4IC0xMi4yMDcwMzFRNDkuODUzNTE2IC0xMi4yMDcwMzEgNTIuMzY4MTY0IC0xMi41NzMyNDJRNTQuODgyODEyIC0xMi45Mzk0NTMgNTYuODg0NzY2IC0xMy43MjA3MDNMNTYuODg0NzY2IC0yNy44ODA4NTlMNDUuNDEwMTU2IC0yNy44ODA4NTlMNDUuNDEwMTU2IC00MC40Nzg1MTZMNzQuNzA3MDMxIC00MC40Nzg1MTZMNzQuNzA3MDMxIC01LjQxOTkyMTlaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoNzM1LjAxIDEwMCkiIGQ9Ik05LjE3OTY4NzUgLTcyLjkwMDM5MUwyNy45Nzg1MTYgLTcyLjkwMDM5MUwyNy45Nzg1MTYgLTI5LjE5OTIxOVEyNy45Nzg1MTYgLTIwLjE2NjAxNiAzMC45MzI2MTcgLTE2LjI4NDE4UTMzLjg4NjcxOSAtMTIuNDAyMzQ0IDQwLjU3NjE3MiAtMTIuNDAyMzQ0UTQ3LjMxNDQ1MyAtMTIuNDAyMzQ0IDUwLjI2ODU1NSAtMTYuMjg0MThRNTMuMjIyNjU2IC0yMC4xNjYwMTYgNTMuMjIyNjU2IC0yOS4xOTkyMTlMNTMuMjIyNjU2IC03Mi45MDAzOTFMNzIuMDIxNDg0IC03Mi45MDAzOTFMNzIuMDIxNDg0IC0yOS4xOTkyMTlRNzIuMDIxNDg0IC0xMy43MjA3MDMgNjQuMjU3ODEyIC02LjE1MjM0MzhRNTYuNDk0MTQxIDEuNDE2MDE1NiA0MC41NzYxNzIgMS40MTYwMTU2UTI0LjcwNzAzMSAxLjQxNjAxNTYgMTYuOTQzMzU5IC02LjE1MjM0MzhROS4xNzk2ODc1IC0xMy43MjA3MDMgOS4xNzk2ODc1IC0yOS4xOTkyMTlMOS4xNzk2ODc1IC03Mi45MDAzOTFaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoODE2LjIxMSAxMDApIiBkPSJNNTkuOTEyMTA5IC03MC42MDU0NjlMNTkuOTEyMTA5IC01NS4xNzU3ODFRNTMuOTA2MjUgLTU3Ljg2MTMyOCA0OC4xOTMzNTkgLTU5LjIyODUxNlE0Mi40ODA0NjkgLTYwLjU5NTcwMyAzNy40MDIzNDQgLTYwLjU5NTcwM1EzMC42NjQwNjIgLTYwLjU5NTcwMyAyNy40NDE0MDYgLTU4Ljc0MDIzNFEyNC4yMTg3NSAtNTYuODg0NzY2IDI0LjIxODc1IC01Mi45Nzg1MTZRMjQuMjE4NzUgLTUwLjA0ODgyOCAyNi4zOTE2MDIgLTQ4LjQxMzA4NlEyOC41NjQ0NTMgLTQ2Ljc3NzM0NCAzNC4yNzczNDQgLTQ1LjYwNTQ2OUw0Mi4yODUxNTYgLTQzLjk5NDE0MVE1NC40NDMzNTkgLTQxLjU1MjczNCA1OS41NzAzMTIgLTM2LjU3MjI2NlE2NC42OTcyNjYgLTMxLjU5MTc5NyA2NC42OTcyNjYgLTIyLjQxMjEwOVE2NC42OTcyNjYgLTEwLjM1MTU2MiA1Ny41NDM5NDUgLTQuNDY3NzczNFE1MC4zOTA2MjUgMS40MTYwMTU2IDM1LjY5MzM1OSAxLjQxNjAxNTZRMjguNzU5NzY2IDEuNDE2MDE1NiAyMS43NzczNDQgMC4wOTc2NTYyNVExNC43OTQ5MjIgLTEuMjIwNzAzMSA3LjgxMjUgLTMuODA4NTkzOEw3LjgxMjUgLTE5LjY3NzczNFExNC43OTQ5MjIgLTE1Ljk2Njc5NyAyMS4zMTM0NzcgLTE0LjA4NjkxNFEyNy44MzIwMzEgLTEyLjIwNzAzMSAzMy44ODY3MTkgLTEyLjIwNzAzMVE0MC4wMzkwNjIgLTEyLjIwNzAzMSA0My4zMTA1NDcgLTE0LjI1NzgxMlE0Ni41ODIwMzEgLTE2LjMwODU5NCA0Ni41ODIwMzEgLTIwLjExNzE4OFE0Ni41ODIwMzEgLTIzLjUzNTE1NiA0NC4zNjAzNTIgLTI1LjM5MDYyNVE0Mi4xMzg2NzIgLTI3LjI0NjA5NCAzNS40OTgwNDcgLTI4LjcxMDkzOEwyOC4yMjI2NTYgLTMwLjMyMjI2NlExNy4yODUxNTYgLTMyLjY2NjAxNiAxMi4yMzE0NDUgLTM3Ljc5Mjk2OVE3LjE3NzczNDQgLTQyLjkxOTkyMiA3LjE3NzczNDQgLTUxLjYxMTMyOFE3LjE3NzczNDQgLTYyLjUgMTQuMjA4OTg0IC02OC4zNTkzNzVRMjEuMjQwMjM0IC03NC4yMTg3NSAzNC40MjM4MjggLTc0LjIxODc1UTQwLjQyOTY4OCAtNzQuMjE4NzUgNDYuNzc3MzQ0IC03My4zMTU0M1E1My4xMjUgLTcyLjQxMjEwOSA1OS45MTIxMDkgLTcwLjYwNTQ2OVoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg4ODguMjMyIDEwMCkiIGQ9Ik0wLjQ4ODI4MTI1IC03Mi45MDAzOTFMNjcuNjc1NzgxIC03Mi45MDAzOTFMNjcuNjc1NzgxIC01OC42OTE0MDZMNDMuNTA1ODU5IC01OC42OTE0MDZMNDMuNTA1ODU5IDBMMjQuNzA3MDMxIDBMMjQuNzA3MDMxIC01OC42OTE0MDZMMC40ODgyODEyNSAtNTguNjkxNDA2TDAuNDg4MjgxMjUgLTcyLjkwMDM5MVoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSg5NTYuNDQ1IDEwMCkiIGQ9Ik05LjE3OTY4NzUgLTcyLjkwMDM5MUw1OS45MTIxMDkgLTcyLjkwMDM5MUw1OS45MTIxMDkgLTU4LjY5MTQwNkwyNy45Nzg1MTYgLTU4LjY5MTQwNkwyNy45Nzg1MTYgLTQ1LjExNzE4OEw1OC4wMDc4MTIgLTQ1LjExNzE4OEw1OC4wMDc4MTIgLTMwLjkwODIwM0wyNy45Nzg1MTYgLTMwLjkwODIwM0wyNy45Nzg1MTYgLTE0LjIwODk4NEw2MC45ODYzMjggLTE0LjIwODk4NEw2MC45ODYzMjggMEw5LjE3OTY4NzUgMEw5LjE3OTY4NzUgLTcyLjkwMDM5MVoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxMDI0Ljc2IDEwMCkiIGQ9Ik0zNS44ODg2NzIgLTQwLjU3NjE3MlE0MS43OTY4NzUgLTQwLjU3NjE3MiA0NC4zNjAzNTIgLTQyLjc3MzQzOFE0Ni45MjM4MjggLTQ0Ljk3MDcwMyA0Ni45MjM4MjggLTUwUTQ2LjkyMzgyOCAtNTQuOTgwNDY5IDQ0LjM2MDM1MiAtNTcuMTI4OTA2UTQxLjc5Njg3NSAtNTkuMjc3MzQ0IDM1Ljg4ODY3MiAtNTkuMjc3MzQ0TDI3Ljk3ODUxNiAtNTkuMjc3MzQ0TDI3Ljk3ODUxNiAtNDAuNTc2MTcyTDM1Ljg4ODY3MiAtNDAuNTc2MTcyWk0yNy45Nzg1MTYgLTI3LjU4Nzg5MUwyNy45Nzg1MTYgMEw5LjE3OTY4NzUgMEw5LjE3OTY4NzUgLTcyLjkwMDM5MUwzNy44OTA2MjUgLTcyLjkwMDM5MVE1Mi4yOTQ5MjIgLTcyLjkwMDM5MSA1OS4wMDg3ODkgLTY4LjA2NjQwNlE2NS43MjI2NTYgLTYzLjIzMjQyMiA2NS43MjI2NTYgLTUyLjc4MzIwM1E2NS43MjI2NTYgLTQ1LjU1NjY0MSA2Mi4yMzE0NDUgLTQwLjkxNzk2OVE1OC43NDAyMzQgLTM2LjI3OTI5NyA1MS43MDg5ODQgLTM0LjA4MjAzMVE1NS41NjY0MDYgLTMzLjIwMzEyNSA1OC42MTgxNjQgLTMwLjEwMjUzOVE2MS42Njk5MjIgLTI3LjAwMTk1MyA2NC43OTQ5MjIgLTIwLjcwMzEyNUw3NSAwTDU0Ljk4MDQ2OSAwTDQ2LjA5Mzc1IC0xOC4xMTUyMzRRNDMuNDA4MjAzIC0yMy41ODM5ODQgNDAuNjQ5NDE0IC0yNS41ODU5MzhRMzcuODkwNjI1IC0yNy41ODc4OTEgMzMuMzAwNzgxIC0yNy41ODc4OTFMMjcuOTc4NTE2IC0yNy41ODc4OTFaIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTEwMS43NiAxMDApIiBkPSJNMTAuMjA1MDc4IC0xOC44OTY0ODRMMjcuNzgzMjAzIC0xOC44OTY0ODRMMjcuNzgzMjAzIC00LjAwMzkwNjJMMTUuNzIyNjU2IDE0LjIwODk4NEw1LjMyMjI2NTYgMTQuMjA4OTg0TDEwLjIwNTA3OCAtNC4wMDM5MDYyTDEwLjIwNTA3OCAtMTguODk2NDg0WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDExMzkuNzUgMTAwKSIgZD0iIi8+PHBhdGggdHJhbnNmb3JtPSJ0cmFuc2xhdGUoMTE3NC41NiAxMDApIiBkPSJNNzQuNzA3MDMxIC01LjQxOTkyMTlRNjcuNjc1NzgxIC0yLjAwMTk1MzEgNjAuMTA3NDIyIC0wLjI5Mjk2ODc1UTUyLjUzOTA2MiAxLjQxNjAxNTYgNDQuNDgyNDIyIDEuNDE2MDE1NlEyNi4yNjk1MzEgMS40MTYwMTU2IDE1LjYyNSAtOC43NjQ2NDg0UTQuOTgwNDY4OCAtMTguOTQ1MzEyIDQuOTgwNDY4OCAtMzYuMzc2OTUzUTQuOTgwNDY4OCAtNTQuMDAzOTA2IDE1LjgyMDMxMiAtNjQuMTExMzI4UTI2LjY2MDE1NiAtNzQuMjE4NzUgNDUuNTA3ODEyIC03NC4yMTg3NVE1Mi43ODMyMDMgLTc0LjIxODc1IDU5LjQ0ODI0MiAtNzIuODUxNTYyUTY2LjExMzI4MSAtNzEuNDg0Mzc1IDcyLjAyMTQ4NCAtNjguNzk4ODI4TDcyLjAyMTQ4NCAtNTMuNzEwOTM4UTY1LjkxNzk2OSAtNTcuMTc3NzM0IDU5Ljg4NzY5NSAtNTguODg2NzE5UTUzLjg1NzQyMiAtNjAuNTk1NzAzIDQ3LjgwMjczNCAtNjAuNTk1NzAzUTM2LjU3MjI2NiAtNjAuNTk1NzAzIDMwLjQ5MzE2NCAtNTQuMzIxMjg5UTI0LjQxNDA2MiAtNDguMDQ2ODc1IDI0LjQxNDA2MiAtMzYuMzc2OTUzUTI0LjQxNDA2MiAtMjQuODA0Njg4IDMwLjI3MzQzOCAtMTguNTA1ODU5UTM2LjEzMjgxMiAtMTIuMjA3MDMxIDQ2LjkyMzgyOCAtMTIuMjA3MDMxUTQ5Ljg1MzUxNiAtMTIuMjA3MDMxIDUyLjM2ODE2NCAtMTIuNTczMjQyUTU0Ljg4MjgxMiAtMTIuOTM5NDUzIDU2Ljg4NDc2NiAtMTMuNzIwNzAzTDU2Ljg4NDc2NiAtMjcuODgwODU5TDQ1LjQxMDE1NiAtMjcuODgwODU5TDQ1LjQxMDE1NiAtNDAuNDc4NTE2TDc0LjcwNzAzMSAtNDAuNDc4NTE2TDc0LjcwNzAzMSAtNS40MTk5MjE5WiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEyNTYuNjQgMTAwKSIgZD0iTTkuMTc5Njg3NSAtNzIuOTAwMzkxTDU5LjkxMjEwOSAtNzIuOTAwMzkxTDU5LjkxMjEwOSAtNTguNjkxNDA2TDI3Ljk3ODUxNiAtNTguNjkxNDA2TDI3Ljk3ODUxNiAtNDUuMTE3MTg4TDU4LjAwNzgxMiAtNDUuMTE3MTg4TDU4LjAwNzgxMiAtMzAuOTA4MjAzTDI3Ljk3ODUxNiAtMzAuOTA4MjAzTDI3Ljk3ODUxNiAtMTQuMjA4OTg0TDYwLjk4NjMyOCAtMTQuMjA4OTg0TDYwLjk4NjMyOCAwTDkuMTc5Njg3NSAwTDkuMTc5Njg3NSAtNzIuOTAwMzkxWiIvPjxwYXRoIHRyYW5zZm9ybT0idHJhbnNsYXRlKDEzMjQuOTUgMTAwKSIgZD0iTTM1Ljg4ODY3MiAtNDAuNTc2MTcyUTQxLjc5Njg3NSAtNDAuNTc2MTcyIDQ0LjM2MDM1MiAtNDIuNzczNDM4UTQ2LjkyMzgyOCAtNDQuOTcwNzAzIDQ2LjkyMzgyOCAtNTBRNDYuOTIzODI4IC01NC45ODA0NjkgNDQuMzYwMzUyIC01Ny4xMjg5MDZRNDEuNzk2ODc1IC01OS4yNzczNDQgMzUuODg4NjcyIC01OS4yNzczNDRMMjcuOTc4NTE2IC01OS4yNzczNDRMMjcuOTc4NTE2IC00MC41NzYxNzJMMzUuODg4NjcyIC00MC41NzYxNzJaTTI3Ljk3ODUxNiAtMjcuNTg3ODkxTDI3Ljk3ODUxNiAwTDkuMTc5Njg3NSAwTDkuMTc5Njg3NSAtNzIuOTAwMzkxTDM3Ljg5MDYyNSAtNzIuOTAwMzkxUTUyLjI5NDkyMiAtNzIuOTAwMzkxIDU5LjAwODc4OSAtNjguMDY2NDA2UTY1LjcyMjY1NiAtNjMuMjMyNDIyIDY1LjcyMjY1NiAtNTIuNzgzMjAzUTY1LjcyMjY1NiAtNDUuNTU2NjQxIDYyLjIzMTQ0NSAtNDAuOTE3OTY5UTU4Ljc0MDIzNCAtMzYuMjc5Mjk3IDUxLjcwODk4NCAtMzQuMDgyMDMxUTU1LjU2NjQwNiAtMzMuMjAzMTI1IDU4LjYxODE2NCAtMzAuMTAyNTM5UTYxLjY2OTkyMiAtMjcuMDAxOTUzIDY0Ljc5NDkyMiAtMjAuNzAzMTI1TDc1IDBMNTQuOTgwNDY5IDBMNDYuMDkzNzUgLTE4LjExNTIzNFE0My40MDgyMDMgLTIzLjU4Mzk4NCA0MC42NDk0MTQgLTI1LjU4NTkzOFEzNy44OTA2MjUgLTI3LjU4Nzg5MSAzMy4zMDA3ODEgLTI3LjU4Nzg5MUwyNy45Nzg1MTYgLTI3LjU4Nzg5MVoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDAxLjk1IDEwMCkiIGQ9Ik05LjE3OTY4NzUgLTcyLjkwMDM5MUw1OS45MTIxMDkgLTcyLjkwMDM5MUw1OS45MTIxMDkgLTU4LjY5MTQwNkwyNy45Nzg1MTYgLTU4LjY5MTQwNkwyNy45Nzg1MTYgLTQ1LjExNzE4OEw1OC4wMDc4MTIgLTQ1LjExNzE4OEw1OC4wMDc4MTIgLTMwLjkwODIwM0wyNy45Nzg1MTYgLTMwLjkwODIwM0wyNy45Nzg1MTYgLTE0LjIwODk4NEw2MC45ODYzMjggLTE0LjIwODk4NEw2MC45ODYzMjggMEw5LjE3OTY4NzUgMEw5LjE3OTY4NzUgLTcyLjkwMDM5MVoiLz48cGF0aCB0cmFuc2Zvcm09InRyYW5zbGF0ZSgxNDcwLjI2IDEwMCkiIGQ9Ik0zNS44ODg2NzIgLTQwLjU3NjE3MlE0MS43OTY4NzUgLTQwLjU3NjE3MiA0NC4zNjAzNTIgLTQyLjc3MzQzOFE0Ni45MjM4MjggLTQ0Ljk3MDcwMyA0Ni45MjM4MjggLTUwUTQ2LjkyMzgyOCAtNTQuOTgwNDY5IDQ0LjM2MDM1MiAtNTcuMTI4OTA2UTQxLjc5Njg3NSAtNTkuMjc3MzQ0IDM1Ljg4ODY3MiAtNTkuMjc3MzQ0TDI3Ljk3ODUxNiAtNTkuMjc3MzQ0TDI3Ljk3ODUxNiAtNDAuNTc2MTcyTDM1Ljg4ODY3MiAtNDAuNTc2MTcyWk0yNy45Nzg1MTYgLTI3LjU4Nzg5MUwyNy45Nzg1MTYgMEw5LjE3OTY4NzUgMEw5LjE3OTY4NzUgLTcyLjkwMDM5MUwzNy44OTA2MjUgLTcyLjkwMDM5MVE1Mi4yOTQ5MjIgLTcyLjkwMDM5MSA1OS4wMDg3ODkgLTY4LjA2NjQwNlE2NS43MjI2NTYgLTYzLjIzMjQyMiA2NS43MjI2NTYgLTUyLjc4MzIwM1E2NS43MjI2NTYgLTQ1LjU1NjY0MSA2Mi4yMzE0NDUgLTQwLjkxNzk2OVE1OC43NDAyMzQgLTM2LjI3OTI5NyA1MS43MDg5ODQgLTM0LjA4MjAzMVE1NS41NjY0MDYgLTMzLjIwMzEyNSA1OC42MTgxNjQgLTMwLjEwMjUzOVE2MS42Njk5MjIgLTI3LjAwMTk1MyA2NC43OTQ5MjIgLTIwLjcwMzEyNUw3NSAwTDU0Ljk4MDQ2OSAwTDQ2LjA5Mzc1IC0xOC4xMTUyMzRRNDMuNDA4MjAzIC0yMy41ODM5ODQgNDAuNjQ5NDE0IC0yNS41ODU5MzhRMzcuODkwNjI1IC0yNy41ODc4OTEgMzMuMzAwNzgxIC0yNy41ODc4OTFMMjcuOTc4NTE2IC0yNy41ODc4OTFaIi8+PC9nPgo8L3N2Zz4=" alt="Ma Cave — Guider, déguster, gérer"></h1><img id=vineyard src="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgNTYwIDEwOCIgd2lkdGg9IjU2MCIgaGVpZ2h0PSIxMDgiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjOTk2NDZiIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPjxjaXJjbGUgc3Ryb2tlPSJub25lIiBmaWxsPSIjZjNkZGQ0IiBjeD0iMzQyIiBjeT0iNTAiIHI9IjMxIi8+PGcgc3Ryb2tlPSIjYzlhY2FhIj48cGF0aCBkPSJNNDIgNzhROTcgNDAgMTU4IDU3VDI0NCA1N1EzMTIgNDIgMzQ1IDUyVDQzNiA1NVE0ODggNDYgNTI4IDY3Ii8+PHBhdGggZD0iTTggODBROTUgNDUgMTkxIDcxTTM2OSA2N1E0MzkgMzAgNTQzIDc1TTM4NSA2OVE0NjEgNDMgNTUzIDgyIi8+PC9nPgo8cGF0aCBkPSJNMzUgMTAyUTE1MCA4NCAyMDQgNjJRMjYxIDM5IDM1OCA2N1E0NDEgODYgNTMxIDk4TDUxMCAxMDhINjBaIiBmaWxsPSIjZmNmOGY1IiBzdHJva2U9Im5vbmUiLz4KPGcgc3Ryb2tlPSIjOWM2MjY5IiBzdHJva2Utd2lkdGg9IjEuMyI+PHBhdGggZD0iTTIxOSA2MFY0MEwyMzcgMjhMMjU1IDQwVjU1TTIxMyA0M0wyMzcgMjZMMjYwIDQzTTI1NSA0MUgyODdMMjc1IDMxSDI0NE0yODMgNDFWNTZNMjI2IDQ4VjQzSDIzMFY0OFpNMjQyIDQ4VjQzSDI0NlY0OFpNMjMyIDU3VjU0UTIzNiA0OCAyNDAgNTRWNTZNMjY0IDQ5VjQ1SDI2OFY0OU0yNzUgNDlWNDVIMjc5VjQ5TTE4NSA3MFY1NEwyMDAgNDZMMjE4IDU1VjYxTTE3OSA1NkwyMDAgNDRMMjE4IDUzTTE5OCA2NVY1OUgyMDRWNjIiLz48L2c+PHBhdGggZmlsbD0iI2ExNmI2YiIgc3Ryb2tlPSJub25lIiBkPSJNMTU5IDc1IHEtOSAtNiAwIC0zMSBxOSAyNSAwIDMxIi8+PHBhdGggZmlsbD0iI2ExNmI2YiIgc3Ryb2tlPSJub25lIiBkPSJNMTcxIDcyIHEtOSAtNiAwIC00NCBxOSAzOCAwIDQ0Ii8+PHBhdGggZmlsbD0iI2ExNmI2YiIgc3Ryb2tlPSJub25lIiBkPSJNMjkzIDU5IHEtOSAtNiAwIC0zMiBxOSAyNiAwIDMyIi8+PHBhdGggZmlsbD0iI2ExNmI2YiIgc3Ryb2tlPSJub25lIiBkPSJNMzAzIDYxIHEtOSAtNiAwIC00NCBxOSAzOCAwIDQ0Ii8+PHBhdGggZmlsbD0iI2ExNmI2YiIgc3Ryb2tlPSJub25lIiBkPSJNMzE1IDYzIHEtOSAtNiAwIC0yOSBxOSAyMyAwIDI5Ii8+PHBhdGggZmlsbD0iI2ExNmI2YiIgc3Ryb2tlPSJub25lIiBkPSJNNDEwIDgxIHEtOSAtNiAwIC0zNSBxOSAyOSAwIDM1Ii8+PHBhdGggZmlsbD0iI2ExNmI2YiIgc3Ryb2tlPSJub25lIiBkPSJNNDIwIDgzIHEtOSAtNiAwIC0yMiBxOSAxNiAwIDIyIi8+PHBhdGggZD0iTTE0IDEwMVExMTkgOTMgMjA0IDYzUTI1MSA0NyAzMTggNjNUNTQxIDEwMyIgc3Ryb2tlLXdpZHRoPSIxLjYiLz48cGF0aCBkPSJNNjYgMTA5UTEyOCA5NSAxNzkgNzhRMjYzIDQ3IDM2NyA4MlQ1MTUgMTA4IiBzdHJva2U9IiNjN2FhYTMiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0xNTcgOTIuODM4MTM5OTMzMjUzIFExMzEgOTguODM4MTM5OTMzMjUzIDI5IDEwOSIvPjxwYXRoIHN0cm9rZT0iI2I0ODE4MSIgZD0iTTE2NSA4OS45OTMwNTAyODQxMjYwOCBRMTQxIDk1Ljk5MzA1MDI4NDEyNjA4IDQ2IDEwOSIvPjxwYXRoIHN0cm9rZT0iI2I0ODE4MSIgZD0iTTE3MyA4Ny4yNDEzMTg4OTExNzAwMiBRMTUxIDkzLjI0MTMxODg5MTE3MDAyIDYzIDEwOSIvPjxwYXRoIHN0cm9rZT0iI2I0ODE4MSIgZD0iTTE4MSA4NC41ODc5NTk1OTMxNzA5IFExNjEgOTAuNTg3OTU5NTkzMTcwOSA4MCAxMDkiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0xODkgODIuMDM4Nzc2NDAzOTY5NDEgUTE3MSA4OC4wMzg3NzY0MDM5Njk0MSA5NyAxMDkiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0xOTcgNzkuNjAwNTg4NTIzMTY0ODkgUTE4MSA4NS42MDA1ODg1MjMxNjQ4OSAxMTQgMTA5Ii8+PHBhdGggc3Ryb2tlPSIjYjQ4MTgxIiBkPSJNMjA1IDc3LjI4MTU1NTI3ODgyMDggUTE5MSA4My4yODE1NTUyNzg4MjA4IDEzMSAxMDkiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0yMTMgNzUuMDkxNjY1OTQ5MTkxNzQgUTIwMSA4MS4wOTE2NjU5NDkxOTE3NCAxNDggMTA5Ii8+PHBhdGggc3Ryb2tlPSIjYjQ4MTgxIiBkPSJNMjIxIDczLjA0MzUxOTU3MzI0ODc0IFEyMTEgNzkuMDQzNTE5NTczMjQ4NzQgMTY1IDEwOSIvPjxwYXRoIHN0cm9rZT0iI2I0ODE4MSIgZD0iTTIyOSA3MS4xNTM2NTkzMzQ3MTMwNSBRMjIxIDc3LjE1MzY1OTMzNDcxMzA1IDE4MiAxMDkiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0yMzcgNjkuNDQ1MDk3MTc0MDkyMSBRMjMxIDc1LjQ0NTA5NzE3NDA5MjEgMTk5IDEwOSIvPjxwYXRoIHN0cm9rZT0iI2I0ODE4MSIgZD0iTTI0NSA2Ny45NTI4NzE3MDc5NDM4OCBRMjQxIDczLjk1Mjg3MTcwNzk0Mzg4IDIxNiAxMDkiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0yNTMgNjYuNzQgUTI1MSA3Mi43NCAyMzMgMTA5Ii8+PHBhdGggc3Ryb2tlPSIjYjQ4MTgxIiBkPSJNMjYxIDY2LjAgUTI2MSA3Mi4wIDI1MCAxMDkiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0yNjkgNjYuNzQgUTI3MSA3Mi43NCAyNjcgMTA5Ii8+PHBhdGggc3Ryb2tlPSIjYjQ4MTgxIiBkPSJNMjc3IDY3Ljk1Mjg3MTcwNzk0Mzg4IFEyODEgNzMuOTUyODcxNzA3OTQzODggMjg0IDEwOSIvPjxwYXRoIHN0cm9rZT0iI2I0ODE4MSIgZD0iTTI4NSA2OS40NDUwOTcxNzQwOTIxIFEyOTEgNzUuNDQ1MDk3MTc0MDkyMSAzMDEgMTA5Ii8+PHBhdGggc3Ryb2tlPSIjYjQ4MTgxIiBkPSJNMjkzIDcxLjE1MzY1OTMzNDcxMzA1IFEzMDEgNzcuMTUzNjU5MzM0NzEzMDUgMzE4IDEwOSIvPjxwYXRoIHN0cm9rZT0iI2I0ODE4MSIgZD0iTTMwMSA3My4wNDM1MTk1NzMyNDg3NCBRMzExIDc5LjA0MzUxOTU3MzI0ODc0IDMzNSAxMDkiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0zMDkgNzUuMDkxNjY1OTQ5MTkxNzQgUTMyMSA4MS4wOTE2NjU5NDkxOTE3NCAzNTIgMTA5Ii8+PHBhdGggc3Ryb2tlPSIjYjQ4MTgxIiBkPSJNMzE3IDc3LjI4MTU1NTI3ODgyMDggUTMzMSA4My4yODE1NTUyNzg4MjA4IDM2OSAxMDkiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0zMjUgNzkuNjAwNTg4NTIzMTY0ODkgUTM0MSA4NS42MDA1ODg1MjMxNjQ4OSAzODYgMTA5Ii8+PHBhdGggc3Ryb2tlPSIjYjQ4MTgxIiBkPSJNMzMzIDgyLjAzODc3NjQwMzk2OTQxIFEzNTEgODguMDM4Nzc2NDAzOTY5NDEgNDAzIDEwOSIvPjxwYXRoIHN0cm9rZT0iI2I0ODE4MSIgZD0iTTM0MSA4NC41ODc5NTk1OTMxNzA5IFEzNjEgOTAuNTg3OTU5NTkzMTcwOSA0MjAgMTA5Ii8+PHBhdGggc3Ryb2tlPSIjYjQ4MTgxIiBkPSJNMzQ5IDg3LjI0MTMxODg5MTE3MDAyIFEzNzEgOTMuMjQxMzE4ODkxMTcwMDIgNDM3IDEwOSIvPjxwYXRoIHN0cm9rZT0iI2I0ODE4MSIgZD0iTTM1NyA4OS45OTMwNTAyODQxMjYwOCBRMzgxIDk1Ljk5MzA1MDI4NDEyNjA4IDQ1NCAxMDkiLz48cGF0aCBzdHJva2U9IiNiNDgxODEiIGQ9Ik0zNjUgOTIuODM4MTM5OTMzMjUzIFEzOTEgOTguODM4MTM5OTMzMjUzIDQ3MSAxMDkiLz48L3N2Zz4=" alt=""><div class=actions><button class=primary id=sync37 hidden>Synchroniser</button><button id=save disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M6 10H3v11h18V10h-3"/></svg>Exporter</button><input hidden type=file id=file accept=".xlsx"><input hidden type=file id=logoFile accept="image/png,image/jpeg,image/webp"><button type=button id=moreFiles aria-controls="fileOptions" aria-label="Plus d’options" aria-expanded=false><svg viewBox="0 0 24 24" fill="currentColor"><circle cx="5" cy="12" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="19" cy="12" r="2"/></svg></button><div hidden id=fileOptions><button type=button id=openCloud>iCloud Drive · Transfert manuel</button><button type=button id=restoreFile>Ouvrir une sauvegarde Excel</button><button type=button id=pickLogo>Changer le logo</button><button type=button id=resetLogo hidden>Rétablir le logo d’origine</button><small>Le logo personnalisé est propre à cet appareil.</small><span id=offline></span></div></div></div></header><div hidden id=banner><div><div id=headline></div><div id=metrics></div><div id=mix><div id=legend aria-label="Filtrer par couleur"></div></div></div></div>
-<dialog id="echanges"><h2>Synchroniser</h2><p>iCloud Drive › Ma Cave › Échanges</p><p><button class="primary" id="envoyer">Envoyer mes sorties</button></p><p><button class="primary" id="recevoir">Recevoir les sorties</button></p><p id="aide">Pour envoyer, choisis Enregistrer dans Fichiers puis Échanges. Pour recevoir, sélectionne les fichiers MaCave-Sorties dans ce dossier.</p><form method="dialog"><button>Fermer</button></form></dialog><input type="file" id="journaux" accept=".txt,text/plain" multiple hidden><main><div role=status id=message37 style="color:#484341;text-align:center;padding:6px;font-size:14px"></div><article hidden id=notice>Stockage local indisponible. Exporte ta base avant de fermer cette fenêtre et rouvre le dernier export à la prochaine session.</article><section id=home><article><h2>Ta cave, à portée de main</h2><p>Ouvre Database-Cave.xlsx ou ton dernier export pour retrouver tes vins.</p><button class=primary onclick="$('file').click()">Choisir mon classeur</button></article></section>
+<dialog id="echanges"><h2>Synchroniser</h2><p>iCloud Drive › Ma Cave › Échanges</p><p><button class="primary" id="envoyer">Envoyer mes modifications</button></p><p><button class="primary" id="recevoir">Recevoir les modifications</button></p><p id="aide">Fiches, photos, stocks et sorties. Enregistre le fichier MaCave-Modifications dans Échanges. Sur l’autre appareil, sélectionne ce fichier pour le recevoir.</p><form method="dialog"><button>Fermer</button></form></dialog><input type="file" id="journaux" accept=".txt,text/plain" hidden><main><div role=status id=message37 style="color:#484341;text-align:center;padding:6px;font-size:14px"></div><article hidden id=notice>Stockage local indisponible. Exporte ta base avant de fermer cette fenêtre et rouvre le dernier export à la prochaine session.</article><section id=home><article><h2>Ta cave, à portée de main</h2><p>Ouvre Database-Cave.xlsx ou ton dernier export pour retrouver tes vins.</p><button class=primary onclick="$('file').click()">Choisir mon classeur</button></article></section>
 <section hidden id=app><div id=switcher><button id=tabV onclick="goStats(false)">Mes vins</button><button id=tabS onclick="goStats(true)">Statistiques</button><button id=tabP onclick="openPlan(site||mapSite)">Plan de cave</button><button id=tabFood onclick="openFood()">Accords</button></div><div id="food" hidden>
 <article class="dishBox">
 <small>ACCORDS METS ET VINS</small>
@@ -602,7 +607,7 @@ html{background:#f4f5f7}body:before{display:none}header{background:#ffffffb8}#ba
 <p id="foodNote">Les accords de tes fiches sont prioritaires. Les suggestions web proviennent d’une sélection hors ligne de 15 appellations, par couleur. Vérifie le style de ta cuvée. Les liens vers les sources nécessitent Internet.</p>
 </div>
 <nav id=topbar><input type=search placeholder="Rechercher un vin, une année, un casier…" id=q aria-label="Recherche"><select id=color aria-label="Couleur"><option value="">Toutes couleurs</option><option>Rouge</option><option>Blanc</option><option>Rosé</option></select><select id=stock aria-label="Disponibilité"><option>En stock</option><option>Toutes les fiches</option><option>Épuisés</option></select><button id=undo>Annuler la sortie</button></nav><div id=controls><div id=quick></div><div id=more hidden></div></div><div id=floor hidden></div><div id=report hidden></div><div id=tag></div><button id=add onclick="newWine()">+ Nouvelle fiche</button><div class=row id=listTitle><h2>Mes vins</h2><div id=count></div></div></section>
-<div id=status role=status></div><div id=list></div><article><details><summary>Mode d’emploi et sauvegarde</summary><p>Les filtres avec une longue liste proposent une recherche sans accents. Dans Statistiques, ouvre Bilan par année pour retrouver les achats, les sorties et les notes. Dans Plan de cave, touche un casier ou cherche un domaine. Depuis une fiche, utilise Voir sur le plan. Les graphiques de stock ouvrent les fiches correspondantes. Les entrées et sorties historiques regroupent les deux lieux. Le rangement proposé conserve la région et la couleur de chaque casier. Les casiers voisins sont privilégiés pour le même vin puis la même appellation. Touche une proposition pour la reprendre et confirme avec Enregistrer. Les possibilités dépendent du plan enregistré. Si un casier ne suffit pas, renseigne plusieurs codes séparés par un tiret ou retrouve les bouteilles restantes dans « À localiser ». Les flèches des champs ouvrent les listes. La région filtre les appellations. Tu peux aussi saisir une nouvelle valeur. Utilise + Nouvelle fiche pour saisir un vin. Photographier la bouteille entière de face sur un fond blanc donne les meilleurs résultats. Ajuste le cadrage avant d’enregistrer. Pour reprendre un export, utilise « … » puis « Ouvrir une sauvegarde Excel ». Ouvre une fiche puis sélectionne Modifier et Enregistrer. Recherche un champ par son nom ou par sa colonne. Dans Historique, affiche les 25 années pour compléter une année sans sortie. Les rubriques donnent accès aux informations du vin, à sa photo et à son historique. Une sortie enregistre une consommation. La correction manuelle des quantités ne touche pas à l’historique. Annuler revient sur la dernière action.</p><p>Exporte une copie après chaque séance. Le fichier HTML ne se réécrit pas. Pour changer d’appareil, transfère cette copie avec AirDrop ou Fichiers et ouvre-la sur l’autre appareil. Utilise une seule copie à la fois. Il n’y a pas de fusion automatique.</p><p>Utilise uniquement la base indépendante au format .xlsx. Le classeur d’origine reste séparé. Pour conserver tes modifications, clique sur Exporter puis sauvegarde le nouveau fichier.</p></details></article></main>
+<div id=status role=status></div><div id=list></div><article><details><summary>Mode d’emploi et sauvegarde</summary><p>Les filtres avec une longue liste proposent une recherche sans accents. Dans Statistiques, ouvre Bilan par année pour retrouver les achats, les sorties et les notes. Dans Plan de cave, touche un casier ou cherche un domaine. Depuis une fiche, utilise Voir sur le plan. Les graphiques de stock ouvrent les fiches correspondantes. Les entrées et sorties historiques regroupent les deux lieux. Le rangement proposé conserve la région et la couleur de chaque casier. Les casiers voisins sont privilégiés pour le même vin puis la même appellation. Touche une proposition pour la reprendre et confirme avec Enregistrer. Les possibilités dépendent du plan enregistré. Si un casier ne suffit pas, renseigne plusieurs codes séparés par un tiret ou retrouve les bouteilles restantes dans « À localiser ». Les flèches des champs ouvrent les listes. La région filtre les appellations. Tu peux aussi saisir une nouvelle valeur. Utilise + Nouvelle fiche pour saisir un vin. Photographier la bouteille entière de face sur un fond blanc donne les meilleurs résultats. Ajuste le cadrage avant d’enregistrer. Pour reprendre un export, utilise « … » puis « Ouvrir une sauvegarde Excel ». Ouvre une fiche puis sélectionne Modifier et Enregistrer. Recherche un champ par son nom ou par sa colonne. Dans Historique, affiche les 25 années pour compléter une année sans sortie. Les rubriques donnent accès aux informations du vin, à sa photo et à son historique. Une sortie enregistre une consommation. La correction manuelle des quantités ne touche pas à l’historique. Annuler revient sur la dernière action.</p><p>Exporte une copie après chaque séance. Le fichier HTML ne se réécrit pas. Pour synchroniser deux appareils partis du même classeur, envoie tes modifications dans Échanges, puis reçois le fichier sur l’autre appareil. Si chaque appareil a des modifications, renvoie ensuite le résultat dans l’autre sens. Chaque fichier contient les changements cumulés et les dernières photos modifiées. Garde ces fichiers privés. Après un échange, les changements transmis ne peuvent plus être annulés avec le bouton Annuler.</p><p>Utilise uniquement la base indépendante au format .xlsx. Le classeur d’origine reste séparé. Pour conserver tes modifications, clique sur Exporter puis sauvegarde le nouveau fichier.</p></details></article></main>
 <dialog id=filterMenu aria-labelledby="filterTitle"><div class=menuHead><h2 id=filterTitle></h2><button id=filterClose type=button aria-label="Fermer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M6 18 18 6"/></svg></button></div><input id=filterQuery type=search aria-label="Rechercher une option" autocomplete=off><div id=filterItems></div></dialog><dialog id="lens" aria-label="Photo de la bouteille">
 <div class="lensTools"><button type="button" onclick="$('lens').close()">Fermer</button></div>
 <div id="lensFrame"><button type="button" id="lensZoom" onclick="zoomAt(event)" aria-label="Zoom sur la bouteille" aria-pressed="false"><img id="lensPhoto" onload="fitLens(this)" alt="Bouteille"></button></div><p id="lensName"></p>
@@ -1816,7 +1821,7 @@ async function commit37(moves,lock=lock37){
  if((req.result?.rev||'')!==rev37){conflict=true;tx.abort();return}
  try{os.put({anchor:anchor37,rev,lock,events:moves.slice(offset37)},log37)}catch{tx.abort()}
  }
- tx.onabort=()=>no(Error(conflict?'Une autre fenêtre a modifié le stock. Recharge la page.':'Enregistrement des sorties impossible. Stock inchangé.'))
+ tx.onabort=()=>no(Error(conflict?'Une autre fenêtre a modifié le stock. Recharge la page.':'Échec de l’enregistrement. Modifications non appliquées.'))
  tx.oncomplete=ok
  })
  rev37=rev;lock37=lock;state.moves=moves;rows=next;render()
@@ -1831,13 +1836,14 @@ function grab37(){
 let pending37=grab37()
 async function receive37(){
  if(!pending37||!ready37)return
- if(busy||document.querySelector('dialog[open]'))return say37('Ferme la fiche et relance Ouvrir Ma Cave.')
+ if(busy||document.querySelector('dialog[open]'))return say37('Ferme la fiche et relance Ma Cave.')
  busy=true
  try{
  const raw=pending37;pending37=''
  if(raw.length>12000000)throw Error('Trop de journaux. Garde une sauvegarde avant de ranger les anciens fichiers.')
  const lines=dec.decode(Uint8Array.from(atob(decodeURIComponent(raw).replace(/\s/g,'')),c=>c.charCodeAt(0))).split(/\r?\n/)
  const known=new Map(state.moves.slice(offset37).map(m=>[m.uid,m])),fresh=[]
+ const importedExits=new Set(state.moves.slice(offset37).flatMap(m=>Object.values(m.historySync||{}).flatMap(h=>h.filter(op=>op[1]===-1).map(op=>op[0]))))
  let valid=false
  for(const line of lines.filter(l=>l.trim())){
  const obj=JSON.parse(line)
@@ -1846,6 +1852,7 @@ async function receive37(){
  valid=true
  for(const m of obj.moves){
  if(!m||!Number.isSafeInteger(m.i)||m.i<0||m.i>=original.length||!['AG','AI'].includes(m.k)||!Number.isInteger(m.year)||m.year<2011||m.year>2035||typeof m.uid!=='string'||!/^[a-f0-9-]{36}$/.test(m.uid)||Object.keys(m).length!==4)throw Error('Journal invalide.')
+ if(importedExits.has(m.uid))continue
  const prev=known.get(m.uid)
  if(prev){if(['i','k','year'].some(k=>m[k]!==prev[k]))throw Error('Sorties incompatibles.');continue}
  if(state.moves.slice(offset37).some(x=>x.i===m.i&&x.patch&&('AG' in x.patch||'AI' in x.patch)))throw Error('Stock modifié manuellement. Vérifie la fiche avant fusion.')
@@ -1862,41 +1869,180 @@ async function receive37(){
 }
 window.addEventListener('hashchange',()=>{pending37=grab37();receive37()})
 const iphone=/iPhone|iPad|iPod/.test(navigator.userAgent)||(navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1)
-$('sync37').onclick=()=>{
- if(!ready37||busy)return
- if(iphone||window.navigator.standalone||matchMedia('(display-mode: standalone)').matches&&navigator.maxTouchPoints>0) $('echanges').showModal()
- else sendStock()
+// Each field keeps the identifiers of the edits it incorporates. A nonzero
+// delta is reserved for a bottle taken out and its matching annual counter.
+const labelsSync={...Object.assign({},...groups.map(g=>g[1])),C:'Lot',pic:'Photo'}
+const allowedSync=k=>Object.hasOwn(labelsSync,k)&&!computed.includes(k)
+const uidSync=u=>typeof u==='string'&&/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(u)
+const maxSync=48*1024*1024
+function snapshotSync(){
+ const ids=rows.map((r,i)=>String(i)),fields=rows.map(()=>({}))
+ for(const m of state.moves.slice(offset37)){
+  if(m.create)ids[m.i]=m.uid
+  const f=fields[m.i]
+  if(m.historySync){for(const [k,h] of Object.entries(m.historySync))f[k]=h.slice();continue}
+  const add=(k,d)=>{if(allowedSync(k))(f[k]??=[]).push([m.uid,d])}
+  if(m.patch){for(const k of Object.keys(m.patch))add(k,0);if(m.image)add('pic',0)}
+  else{add(m.k,-1);add(annual[m.year-2011][0],1)}
+ }
+ const changes=[]
+ fields.forEach((f,i)=>{
+  if(Object.keys(f).length)changes.push({id:ids[i],fields:Object.fromEntries(Object.entries(f).map(([k,h])=>[k,[rows[i][k]??null,h]]))})
+ })
+ return {version:'MaCave-Fiches-1',base:base37,anchor:anchor37,changes}
 }
-$('recevoir').onclick=()=>{$('echanges').close();$('journaux').click()}
-$('journaux').onchange=async e=>{
- const files=Array.from(e.target.files);e.target.value=''
- if(!files.length||busy)return
- try{
- if(files.some(f=>!/^MaCave-(Sorties-|39-S-).*\.txt$/i.test(f.name))||files.reduce((n,f)=>n+f.size,0)>8000000)throw Error('Sélectionne uniquement les journaux de sorties, 8 Mo maximum.')
- const lines=await Promise.all(files.map(f=>f.text()))
- pending37=btoa(lines.join('\n'))
- await receive37()
- }catch(err){say37('Lecture interrompue · '+err.message)}
+function checkSync(ok){if(!ok)throw Error('Fichier de modifications invalide. Aucune modification appliquée.')}
+function checkFieldSync(k,v,h){
+ checkSync(allowedSync(k)&&Array.isArray(h)&&h.length)
+ const seen=new Set()
+ for(const op of h){
+  checkSync(Array.isArray(op)&&op.length===2&&uidSync(op[0])&&!seen.has(op[0]))
+  seen.add(op[0])
+  checkSync(op[1]===0||(op[1]===-1&&['AG','AI'].includes(k))||(op[1]===1&&annual.some(a=>a[0]===k)))
+ }
+ if(k==='pic')return checkSync(typeof v==='string'&&/^data:image\/jpeg;base64,\/9j\/[a-zA-Z0-9+/]+={0,2}$/.test(v))
+ checkSync(v===null||typeof v==='string'&&v.length<=65535||Number.isFinite(v))
+ if(k==='B'||counts.includes(k))checkSync(v===null&&!['B','AG','AI','AB'].includes(k)||Number.isSafeInteger(v)&&v>=(['B','AB'].includes(k)?1:0))
+ if(k==='L')checkSync(typeof v==='string'&&v.trim())
+ if(['AD','AE','S'].includes(k))checkSync(v===null||k==='AE'&&v==='n/a'||Number.isFinite(v)&&v>=0)
 }
-$('envoyer').onclick=()=>{$('echanges').close();sendStock(true)}
+function chooseSync(row,k,a,b){
+ return new Promise(resolve=>{
+  const d=document.createElement('dialog')
+  d.className='resolveSync'
+  const head=document.createElement('h3')
+  head.textContent=[row.L,row.M,row.I,labelsSync[k]].filter(Boolean).join(' · ')
+  d.append(head)
+  const p=document.createElement('p')
+  p.textContent='Les deux appareils ont modifié ce champ. Quelle valeur conserver ?'
+  d.append(p)
+  function option(label,v,result){
+   const button=document.createElement('button')
+   button.textContent=label
+   if(k==='pic'&&v){const img=new Image();img.src=v;button.append(img)}
+   else if(v!==undefined)button.append(document.createElement('br'),String(v??'Champ vide'))
+   button.onclick=()=>d.close(result);d.append(button)
+  }
+  option('Cet appareil',a,'here');option('Fichier reçu',b,'there')
+  if(['AI','AG',...annual.map(x=>x[0])].includes(k)){
+   const input=document.createElement('input');input.type='number';input.min='0';input.placeholder='Quantité finale exacte'
+   d.append(input)
+   const btn=document.createElement('button');btn.textContent='Utiliser cette quantité'
+   btn.onclick=()=>{if(input.value&&Number.isSafeInteger(+input.value)&&+input.value>=0)d.close('n'+input.value)}
+   d.append(btn)
+  }
+  option('Annuler tout l’import',undefined,'cancel')
+  d.onclose=()=>{const r=d.returnValue;d.remove();resolve(r==='here'?a:r==='there'?b:r.startsWith('n')?+r.slice(1):undefined)}
+  document.body.append(d);d.showModal()
+ })
+}
+async function mergeSync(packet){
+ checkSync(packet?.version==='MaCave-Fiches-1'&&Array.isArray(packet.changes))
+ if(packet.base!==base37||packet.anchor!==anchor37)throw Error('Classeur de départ différent. Les deux caves sont conservées.')
+ const own=new Map(snapshotSync().changes.map(c=>[c.id,c.fields]))
+ const positions=new Map(rows.map((r,i)=>[String(i),i]))
+ for(const m of state.moves.slice(offset37))if(m.create)positions.set(m.uid,m.i)
+ const seen=new Set(),fresh=[],summary=[]
+ let size=rows.length,line=Math.max(...rows.map(r=>r.line)),photos=0
+ for(const {id,fields} of packet.changes){
+  checkSync(typeof id==='string'&&!seen.has(id)&&fields&&typeof fields==='object'&&!Array.isArray(fields))
+  seen.add(id)
+  const create=!positions.has(id),i=create?size++:positions.get(id)
+  if(create)checkSync(uidSync(id)&&['B','L','AG','AI','AB'].every(k=>Object.hasOwn(fields,k)))
+  const m={i,uid:create?id:crypto.randomUUID(),patch:{},historySync:{}}
+  if(create){m.create=true;m.line=++line}
+  const changed=[]
+  for(const [k,pair] of Object.entries(fields)){
+   checkSync(Array.isArray(pair)&&pair.length===2)
+   let [v,h]=pair
+   checkFieldSync(k,v,h)
+   const [here,local]=own.get(id)?.[k]||[rows[i]?.[k],[]]
+   const lh=new Map(local),rh=new Map(h)
+   const incoming=h.filter(([u])=>!lh.has(u)),ours=local.filter(([u])=>!rh.has(u))
+   for(const [u,d] of h)if(lh.has(u))checkSync(lh.get(u)===d)
+   if(!incoming.length){if(!ours.length)checkSync(here===v);continue}
+   const history=local.concat(incoming)
+   if(ours.length){
+    if(ours.concat(incoming).every(x=>x[1]!==0)){
+     v=Number(here)+incoming.reduce((sum,x)=>sum+x[1],0)
+     if(v<0)throw Error('Sorties cumulées supérieures au stock de '+rows[i].L+'. Vérifie les deux appareils.')
+    }else if(v!==here){
+     v=await chooseSync(rows[i],k,here,v)
+     if(v===undefined)return say37('Import annulé.')
+     history.push([crypto.randomUUID(),0])
+    }
+   }
+   m.historySync[k]=history
+   if(k==='pic'){
+    const img=new Image();img.src=v
+    try{await img.decode()}catch{throw Error('Photo illisible. Import annulé.')}
+    m.image=v;photos++
+   }else m.patch[k]=v
+   changed.push(labelsSync[k])
+  }
+  if(changed.length){
+   fresh.push(m)
+   summary.push((create?'Nouvelle fiche · ':'')+(m.patch.L||rows[i]?.L)+' · '+(create?'création':changed.join(', ')))
+  }
+ }
+ if(!fresh.length)return say37('Toutes les modifications sont déjà présentes.')
+ const moves=state.moves.concat(fresh),next=replay(original,moves)
+ const nums=new Map(),renamed=[]
+ // Keep existing numbers where possible, assign a free number to a simultaneous creation.
+ let high=Math.max(...next.map(r=>+r.B||0))
+ for(let i=0;i<next.length;i++){
+  const n=+next[i].B
+  if(nums.has(n)){
+   const m=fresh.find(a=>a.i===i&&a.create)
+   if(!m&&!fresh.some(x=>(x.i===i||x.i===nums.get(n))&&Object.hasOwn(x.patch,'B')))continue
+   if(!m)throw Error('Numéro de fiche '+n+' déjà utilisé. Corrige le numéro avant de relancer la synchronisation.')
+   m.patch.B=++high;m.historySync.B.push([crypto.randomUUID(),0])
+   renamed.push(m.patch.L+' · nouveau numéro '+high)
+  }
+  nums.set(n,i)
+ }
+ for(const s of [1,2]){
+  const before=new Map(seatModel(s).unplaced)
+  for(const [i,n] of seatModel(s,next).unplaced)if(n>(before.get(i)||0))renamed.push(next[i].L+' · '+n+' à placer à '+(s===1?'Vaison':'Vienne'))
+ }
+ if(!confirm(['Importer les modifications de '+fresh.length+' fiche(s) dont '+photos+' photo(s) ?',...summary.slice(0,7),summary.length>7?'…':'',...renamed].filter(Boolean).join('\n')))return say37('Import annulé.')
+ await commit37(moves,moves.length)
+ say37('Synchronisation enregistrée · '+fresh.length+' fiche(s) mise(s) à jour.')
+}
 async function sendStock(share=false){
  if(!ready37||busy)return
- const events=state.moves.slice(offset37),moves=events.filter(m=>!m.patch)
- if(!moves.length)return say37('Aucune sortie à envoyer. Les modifications de fiches restent locales.')
- if(moves.some(m=>m.i>=original.length||events.some(x=>x.i===m.i&&x.patch&&('AG' in x.patch||'AI' in x.patch))))return say37('Envoi suspendu · Nouvelle référence ou stock corrigé manuellement. Exporte ta cave.')
- const packet=JSON.stringify({version:'Cave37-S1',base:base37,moves})
- const file=new File([packet],'MaCave-Sorties-'+crypto.randomUUID()+'.txt',{type:'text/plain'})
  busy=true
  try{
- if(share&&navigator.canShare?.({files:[file]})){
- await navigator.share({files:[file]})
- }else{
- const a=document.createElement('a')
- a.href=URL.createObjectURL(file);a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
- }
- await commit37(state.moves,state.moves.length)
- say37('Envoi demandé · Vérifie la présence du fichier dans Échanges.')
- }catch(e){say37(e.name==='AbortError'?'Partage non confirmé. Vérifie Échanges.':e.message)}finally{busy=false}
+  const data=snapshotSync()
+  if(!data.changes.length)return say37('Aucune modification à envoyer.')
+  const stamp=new Date().toISOString().replace(/:/g,'-')
+  const file=new File([JSON.stringify(data)],'MaCave-Modifications-'+stamp+'.txt',{type:'text/plain'})
+  if(file.size>maxSync)throw Error('Fichier supérieur à 48 Mo. Conserve une sauvegarde et réduis la taille des photos.')
+  if(share&&navigator.canShare?.({files:[file]}))await navigator.share({files:[file]})
+  else{
+   const a=document.createElement('a')
+   a.href=URL.createObjectURL(file);a.download=file.name;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),60000)
+  }
+  await commit37(state.moves,state.moves.length)
+  say37('Envoi demandé · Vérifie le fichier dans Échanges.')
+ }catch(e){say37(e.name==='AbortError'?'Partage annulé.':e.message)}finally{busy=false}
+}
+$('sync37').onclick=()=>{if(ready37&&!busy)$('echanges').showModal()}
+$('envoyer').onclick=()=>{$('echanges').close();sendStock(iphone)}
+$('recevoir').onclick=()=>{$('echanges').close();$('journaux').click()}
+$('journaux').onchange=async e=>{
+ const file=e.target.files[0];e.target.value=''
+ if(!file||busy)return
+ busy=true
+ try{
+  if(file.size>maxSync)throw Error('Fichier trop volumineux (48 Mo maximum).')
+  const text=await file.text(),packet=JSON.parse(text)
+  if(packet.version==='Cave37-S1'){
+   if(!/^[\x00-\x7f]+$/.test(text)||text.length>8000000)throw Error('Ancien journal invalide.')
+   pending37=btoa(text);busy=false;return await receive37()
+  }
+  await mergeSync(packet)
+ }catch(err){say37('Import suspendu · '+err.message)}finally{busy=false}
 }
 $('file').disabled=true
 async function start37(){
