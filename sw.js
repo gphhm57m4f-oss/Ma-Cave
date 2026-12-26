@@ -1,4 +1,14 @@
-const nameCache='cave-db37'
-self.oninstall=e=>e.waitUntil(caches.open(nameCache).then(c=>c.addAll(['./','./index.html','./apple-touch-icon.png'])).then(()=>self.skipWaiting()))
+const nameCache='ma-cave-accueil-1'
+const root=new URL('./',self.location.href)
+self.oninstall=e=>e.waitUntil((async()=>{
+ const c=await caches.open(nameCache)
+ await c.addAll(['./','./index.html','./apple-touch-icon.png'].map(f=>new Request(new URL(f,root),{cache:'reload'})))
+ await self.skipWaiting()
+})())
 self.onactivate=e=>e.waitUntil(self.clients.claim())
-self.onfetch=e=>{if(e.request.mode==='navigate')e.respondWith(fetch(e.request).catch(()=>caches.open(nameCache).then(c=>c.match('./index.html'))))}
+self.onfetch=e=>{
+ const u=new URL(e.request.url)
+ if(e.request.mode==='navigate'&&u.origin===root.origin&&[root.pathname,root.pathname+'index.html'].includes(u.pathname)){
+ e.respondWith(fetch(e.request,{cache:'no-cache'}).catch(()=>caches.open(nameCache).then(c=>c.match('./index.html'))))
+ }
+}
