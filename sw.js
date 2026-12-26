@@ -1,4 +1,4 @@
-const nameCache='ma-cave-accueil-3'
+const nameCache='ma-cave-accueil-4'
 const root=new URL('./',self.location.href)
 self.oninstall=e=>e.waitUntil((async()=>{
  const c=await caches.open(nameCache)
